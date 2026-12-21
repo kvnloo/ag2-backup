@@ -247,13 +247,6 @@ async def asks_twice(turn: SuspendedTurn) -> CallToolResult:
     return _finished()
 
 
-async def asks_then_works(turn: SuspendedTurn, gate: asyncio.Event) -> CallToolResult:
-    """Stand in for a held turn that, once answered, is busy rather than parked."""
-    await turn.ask(input_request("First?"))
-    await gate.wait()
-    return _finished()
-
-
 async def parks_until_cancelled(closed: list[str]) -> Any:
     """Stand in for a held turn: parks forever, and records that it was closed."""
     try:
