@@ -470,6 +470,7 @@ files = [
     "test/events",
     "test/files",
     "test/knowledge",
+    "test/mcp",
     "test/mcp_ui",
     "test/observer",
     "test/orchestration",
