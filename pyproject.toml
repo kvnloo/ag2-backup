@@ -448,6 +448,9 @@ files = [
     "test/__init__.py",
     "test/_helpers.py",
     "test/_serving.py",
+    # The A2A integration tests need the A2AConfig typing fix in #3886.
+    "test/a2ui/*.py",
+    "test/a2ui/transports",
     "test/ag_ui",
     "test/beta",
     "test/conftest.py",
